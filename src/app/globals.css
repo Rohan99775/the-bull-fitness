@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #0A0A0C;
+  color: #F4F5F7;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.crimson-glow {
+  box-shadow: 0 10px 30px -5px rgba(239, 35, 60, 0.45);
+}
+
+.gold-glow {
+  box-shadow: 0 8px 25px -5px rgba(255, 183, 3, 0.35);
+}
+
+/* Custom Range Slider Styling for BMI Calculator */
+input[type='range'].bull-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: #262934;
+  height: 8px;
+  border-radius: 999px;
+  outline: none;
+}
+
+input[type='range'].bull-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #EF233C;
+  border: 3px solid #FFB703;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+input[type='range'].bull-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+input[type='range'].bull-slider::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #EF233C;
+  border: 3px solid #FFB703;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+/* Scroll Reveal Utility */
+.reveal-up {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.reveal-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}

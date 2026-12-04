@@ -1,0 +1,62 @@
+[
+  {
+    "id": "tb-101",
+    "name": "Harshvardhan Mewada",
+    "phone": "+91 98264 31209",
+    "goal": "Muscle Gain",
+    "shift": "Evening (4:00 PM - 10:00 PM)",
+    "isStudent": true,
+    "status": "New Trial",
+    "source": "Website Trial Pass",
+    "createdAt": "12 mins ago",
+    "notes": "B.Com 2nd Yr student. Wants evening batch with 2 classmates."
+  },
+  {
+    "id": "tb-102",
+    "name": "Priyanka Rathore",
+    "phone": "+91 94253 88412",
+    "goal": "Women's Batch",
+    "shift": "Morning (6:00 AM - 10:45 AM)",
+    "isStudent": false,
+    "status": "New Trial",
+    "source": "Website Trial Pass",
+    "createdAt": "45 mins ago",
+    "notes": "Chanakyapuri resident near Sai Mandir. Interested in morning cardio & Zumba."
+  },
+  {
+    "id": "tb-103",
+    "name": "Ankit Parmar",
+    "phone": "+91 97521 60498",
+    "goal": "Fat Loss",
+    "shift": "Morning (6:00 AM - 10:45 AM)",
+    "isStudent": true,
+    "status": "WhatsApp Sent",
+    "source": "Website Trial Pass",
+    "createdAt": "Yesterday",
+    "notes": "Student lead. Sent 1-day trial pass for tomorrow 7:00 AM."
+  },
+  {
+    "id": "tb-104",
+    "name": "Sneha Chouhan",
+    "phone": "+91 99812 45011",
+    "goal": "Dance & Yoga",
+    "shift": "Evening (4:00 PM - 10:00 PM)",
+    "isStudent": true,
+    "status": "Trial Visited",
+    "source": "Walk-In Desk",
+    "createdAt": "2 days ago",
+    "notes": "Attended evening Zumba trial. Quoted ₹2,000 Quarterly Student Offer via GPay."
+  },
+  {
+    "id": "tb-105",
+    "name": "Vikram Singh Thakur",
+    "phone": "+91 98930 77145",
+    "goal": "Muscle Gain",
+    "shift": "Evening (4:00 PM - 10:00 PM)",
+    "isStudent": false,
+    "status": "Joined",
+    "source": "Website Trial Pass",
+    "createdAt": "3 days ago",
+    "notes": "Joined 3 Months Quarterly Transformation Plan. Paid ₹2,500 via Google Pay."
+  }
+]
